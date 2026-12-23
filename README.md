@@ -1,3 +1,7 @@
+# Demostration of the portfolio 
+
+Link : https://fani-mabaso-profile.vercel.app/
+
 # Personal Portfolio Website
 
 Welcome to my personal portfolio website! This project showcases my background, technical skills, certifications, and selected projects as a final-year Information Technology student.
@@ -22,6 +26,8 @@ This portfolio was designed and developed to provide an overview of my experienc
 - CSS3
 - JavaScript
 - Git & GitHub
+- Power BI
+- Oracle 
 
 ## Getting Started
 
